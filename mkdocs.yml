@@ -1,0 +1,15 @@
+site_name: My Bibliotecas
+site_author: Ваше Names Sans
+site_description: 'Калькулятурний буржуй із ряжанкой морожоного'
+# Налаштування зовнішнього вигляду
+theme:
+
+name: material
+language: uk # Додамо українську мову для елементів інтерфейсу
+# Налаштування структури навігаційного меню
+nav:
+  - 'Головна': 'index.md'
+  - 'Посібник користувача':
+    - 'Встановлення': 'guide/installation.md'
+    - 'Приклади використання': 'guide/usage.md'
+  - 'Про проєкт': 'about.md'
